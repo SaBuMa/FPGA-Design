@@ -1,1 +1,3 @@
-# Images used in the FIFO Buffer Project
+# FIFO Buffer: Images
+
+Diagrams, RTL views and results used in the [project page](../readme.md).
