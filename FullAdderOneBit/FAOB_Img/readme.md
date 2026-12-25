@@ -1,1 +1,3 @@
-# Images for the project Full Adder One Bit
+# Full Adder, 1 Bit: Images
+
+Diagrams, RTL views and results used in the [project page](../readme.md).
