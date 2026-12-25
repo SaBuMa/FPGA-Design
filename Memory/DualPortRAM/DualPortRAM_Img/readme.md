@@ -1,1 +1,3 @@
-# Image files for the Dual Port RAM project
+# Dual-Port RAM: Images
+
+Diagrams, RTL views and results used in the [project page](../readme.md).
